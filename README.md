@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/09ed5cd3-548a-4124-9e75-0343e6b148e5
 
 **This project has been sunset.**
 
-*We learned a lot about what it takes to build performant harnesses for long-horizon tasks. However, I (Milo) decided that MakeADemo was trying to solve too many difficult problems simultaneously. It makes more sense to build several smaller projects that address those problems independently before attempting this again.*
+*We learned a lot about what it takes to build performant harnesses for long-horizon tasks. However, we decided that MakeADemo was trying to solve too many difficult problems simultaneously. It makes more sense to build several smaller projects that address those problems independently before attempting this again.*
 
 ---
 
